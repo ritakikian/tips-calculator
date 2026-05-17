@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tip Split Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Tip Split Calculator</h1>
+
+    <label>Total Tips Amount</label>
+    <input type="number" id="totalTips" placeholder="Example: 500" />
+
+    <h2>Employees</h2>
+
+    <div id="employees"></div>
+
+    <button onclick="addEmployee()">Add Employee</button>
+    <button onclick="calculateTips()">Calculate Tips</button>
+
+    <h2>Results</h2>
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
